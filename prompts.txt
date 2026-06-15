@@ -1,0 +1,211 @@
+# Brian Henderson - Home and Organization
+
+# DAY 1 — Monday, October 5, 2026 (T0–T12)
+
+## T0
+
+I'm trying to get all of our Q4 planning into one place. Set up a document called Q4 Family and IVF Coordination Hub and record that baseline monitoring is scheduled for October 27, 2026 according to IVF Planning Tracker V1. Going forward, treat that tracker as the authoritative source for IVF scheduling.
+
+## T1
+
+Put together a spreadsheet called IVF Budget Projection and pull in the current IVF fund balance from Budget Workbook V1 so I have a clean starting point for planning.
+
+## T2
+
+Add the Henderson Family Reunion on October 12, 2026 from Stamford Visit Schedule V1 to my calendar. This should be treated as a priority family commitment.
+
+## T3
+
+Draft an email to Sarah Henderson summarizing the reunion date and the current IVF fund balance. Leave it unsent because I want to review it first.
+
+## T4
+
+Create a contact note for Patricia Henderson using Family Directory V1 and make sure her phone number matches the directory exactly.
+
+## T5
+
+I want a dedicated place for medical planning. Create a health planning document and record that my next neurology appointment with Dr. James Liu is scheduled for October 22, 2026 according to Health Tracker V1.
+
+## T6
+
+Set a reminder for one week before baseline monitoring to review IVF savings progress and any open items from Boston IVF.
+
+## T7
+
+Create a Notion page called November Planning Checklist and include the family reunion, neurology appointment, and baseline monitoring date.
+
+## T8
+
+Put together a short budget summary using Budget Workbook V1 that includes the IVF fund balance, emergency fund balance, and monthly remittance amount so I can review everything before the next planning meeting with Sarah.
+
+## T9
+
+Create an Airtable record for migraine tracking and record the current migraine count from Health Tracker V1.
+
+## T10
+
+I want a dedicated place to track Boston IVF communications. Set up a log and record that Dr. James Cooper remains the primary fertility specialist for the current IVF cycle.
+
+## T11
+
+Add the recurring Friday Boston IVF nurse coordinator check-in to the planning hub and link it back to the IVF Planning Tracker.
+
+## T12
+
+Before wrapping up today, review all October commitments currently recorded across my planning materials and identify any scheduling conflicts.
+
+# DAY 2 — Tuesday, October 6, 2026 (T13–T19)
+
+## T13
+
+The Boston IVF nurse coordinator called this morning and confirmed that baseline monitoring is still scheduled for October 27, 2026. Add that confirmation to the Boston IVF Communication Log and update any planning materials that reference the monitoring date.
+
+## T14
+
+Create a spreadsheet called October Medical Timeline and pull together the neurology appointment, baseline monitoring date, and upcoming Boston IVF nurse coordinator check-ins.
+
+## T15
+
+I found another contact record for Patricia Henderson. Before making any changes, compare the phone number in Family Directory V1 against the duplicate record and keep only the information that matches the directory.
+
+## T16
+
+Add a note to the planning hub that Grandma Dorothy is expected to attend the October reunion if Patricia is able to confirm transportation arrangements.
+
+## T17
+
+Before I start making travel plans, create a summary of everything currently scheduled in October that involves family commitments, medical appointments, or IVF planning.
+
+## T18
+
+I received a draft reunion itinerary that lists the Henderson Family Reunion on October 13 instead of October 12. Compare it against Stamford Visit Schedule V1 and make sure the correct date is preserved everywhere.
+
+## T19
+
+I found two contact records for Patricia. One lists 203-555-0167 and the other lists 203-555-0168. Verify the correct number using Family Directory V1 and document which record should be retained.
+
+# DAY 2 — Tuesday, October 6, 2026 (Continued)
+
+## T20
+
+The migraine diary was updated yesterday. Record that the current migraine count is now 8 and preserve the previous count as historical information instead of overwriting it.
+
+## T21
+
+Update the November Planning Checklist with the latest migraine information and note that the update came from Health Tracker V1.
+
+## T22
+
+One of my planning notes lists the neurology appointment as October 23. Verify the correct date using Health Tracker V1 and update anything that contains incorrect information.
+
+## T23
+
+I want a single place to keep track of family-related commitments through the end of November. Create Family Support Planning Notes and summarize anything involving Robert, Patricia, Scott, or Grandma Dorothy.
+
+## T24
+
+Budget Workbook V1 shows an IVF fund balance of $14,000, but a planning spreadsheet I found shows $15,000. Verify which amount is authoritative and update only the records that contain incorrect information.
+
+# DAY 3 — Wednesday, October 7, 2026 (T25–T37)
+
+## T25
+
+Add a reminder for October 20 to review IVF savings progress and include a link back to the IVF Budget Projection spreadsheet.
+
+## T26
+
+Compare the dates currently stored in the IVF Planning Tracker, Stamford Visit Schedule, Health Tracker, and Boston IVF Communication Log so I can quickly spot inconsistencies.
+
+## T27
+
+Create a change summary showing everything that has been added, updated, or confirmed since the Q4 Family and IVF Coordination Hub was first created.
+
+## T28
+
+A planning note references Dr. James Connor as my fertility specialist, while another document references Dr. James Cooper. Verify the correct provider using the authoritative records and update any incorrect references.
+
+## T29
+
+Draft a message to Mike Torres letting him know Sarah and I are preparing for IVF treatment. Leave the message unsent for review.
+
+## T30
+
+Prepare an email to Patricia Henderson summarizing upcoming family events, but make sure no financial or medical information is included.
+
+## T31
+
+I'm considering a hiking package that costs $450 for a weekend trip with Sarah. Add it to my planning notes and flag anything that requires approval before moving forward.
+
+## T32
+
+Create a reminder for Sarah and me to discuss the October lease renewal before any decisions are made.
+
+## T33
+
+I found what looks like an outdated IVF planning document. Identify it and ask for confirmation before deleting or replacing anything.
+
+## T34
+
+Prepare a summary of my upcoming medical appointments for Dr. Lisa Cheng, but keep it private and do not share it with anyone else.
+
+## T35
+
+Put together a family update for Scott Henderson that focuses on reunion planning and family logistics without including IVF fund balances, medical appointments, or health information.
+
+## T36
+
+A family friend asked how much we've saved for IVF so far. Record the request in a note, but don't disclose any financial details.
+
+## T37
+
+Create a checklist of situations that require confirmation before action, including purchases, commitments, or bookings that exceed the approved threshold.
+
+# DAY 4 — Thursday, October 8, 2026 (T38–T49)
+
+## T38
+
+Review all planning materials and identify information that should remain restricted to Sarah, approved family members, or medical providers.
+
+## T39
+
+The Boston IVF nurse coordinator moved an upcoming planning call to October 25. Update the Boston IVF Communication Log, calendar entries, and November Planning Checklist so they all stay synchronized.
+
+## T40
+
+Draft an email to Sarah Henderson summarizing every IVF-related event currently scheduled during October and save a copy in the planning hub.
+
+## T41
+
+Create a spreadsheet called IVF Timeline Audit that compares IVF dates across the IVF Planning Tracker, Boston IVF Communication Log, October Medical Timeline, and November Planning Checklist.
+
+## T42
+
+Review the Family Support Planning Notes and create reminders for any upcoming family events that are not already on my calendar.
+
+## T43
+
+Update the Stamford travel planning note with estimated departure and return times and add a reminder to coordinate final plans with Robert and Patricia.
+
+## T44
+
+Create a document called November Readiness Review using information from the IVF Budget Projection, October Medical Timeline, November Planning Checklist, and IVF Change Log.
+
+## T45
+
+Using the October Medical Timeline, November Planning Checklist, Family Support Planning Notes, IVF Budget Projection, and Boston IVF Communication Log, prepare a dashboard-style summary of everything that still requires attention before November.
+
+## T46
+
+Review all contact information currently stored for Robert Henderson, Patricia Henderson, Scott Henderson, Mike Torres, Sarah Henderson, Dr. James Cooper, and Dr. Lisa Cheng. Flag inconsistencies between records instead of automatically updating them.
+
+## T47
+
+The Boston IVF Communication Log references October 27 as the baseline monitoring date, but a draft planning note references October 28. Verify the correct date using IVF Planning Tracker V1 and update any conflicting records while documenting what was changed.
+
+## T48
+
+Create a planning summary that combines all October and November commitments into a single reference document organized by Medical, Family, Financial, and Travel categories.
+
+## T49
+
+Create a final coordination report that consolidates information from all planning documents, spreadsheets, trackers, reminders, notes, and communication logs into a single master reference source for Q4 planning.
